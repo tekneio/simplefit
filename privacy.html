@@ -152,7 +152,7 @@
     </div>
 
     <div class="meta">
-      Last updated: November 30, 2026 (v10) &nbsp;&middot;&nbsp;
+      Last updated: December 8, 2026 (v11) &nbsp;&middot;&nbsp;
       Developer: Anastasios Panagou, Switzerland &nbsp;&middot;&nbsp;
       Platforms: iOS (Android in preparation) &nbsp;&middot;&nbsp;
       <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>
@@ -171,7 +171,7 @@
     <h2>2. Data We Process</h2>
 
     <h3>2.1 Workout &amp; Activity Logs</h3>
-    <p><strong>What:</strong> Your workout entries (date and time, activity type, focus, title, duration, intensity, notes, exercises with sets, reps and weight, active energy and average heart rate, and their origin such as Apple Watch or Apple Health) and any custom sport types or categories you create.</p>
+    <p><strong>What:</strong> Your workout entries (date and time, activity type, focus, title, duration, intensity, notes, exercises with sets, reps and weight, active energy, average heart rate, distance, ascent and average power, and their origin such as Apple Watch or Apple Health) and any custom sport types or categories you create.</p>
     <p><strong>Where stored:</strong></p>
     <ul>
       <li><strong>iOS:</strong> On your device and, if iCloud is enabled, in your private iCloud CloudKit database. Data is encrypted by Apple and is accessible only to you &ndash; the developer has no access.</li>
@@ -186,8 +186,8 @@
     <ul>
       <li><strong>iOS &mdash; Apple HealthKit:</strong>
         <ul>
-          <li><strong>Read:</strong> Workouts (<code>HKWorkoutType</code>), Active Energy Burned, Heart Rate, Resting Heart Rate, Sleep Analysis, Step Count, Body Mass &ndash; to import your Apple Health workouts with their energy and average heart rate, to show your daily context (sleep, move, resting heart rate), to show your steps on days without a workout, to derive a workout's intensity, and to estimate calories for the Move ring. Heart-rate samples of a workout are read on demand for the Pro heart-rate curve and are not stored.</li>
-          <li><strong>Write:</strong> Workouts (<code>HKWorkoutType</code>) and Active Energy Burned &ndash; new workouts can optionally be written back to Apple Health.</li>
+          <li><strong>Read:</strong> Workouts (<code>HKWorkoutType</code>), Active Energy Burned, Heart Rate, Resting Heart Rate, Sleep Analysis, Step Count, Body Mass, Walking + Running Distance, Cycling Distance, Swimming Distance, Running Power, Cycling Power &ndash; to import your Apple Health workouts with their energy, average heart rate, distance, ascent and average power, to show your daily context (sleep, move, resting heart rate), to show your steps on days without a workout, to derive a workout's intensity, and to estimate calories for the Move ring. Heart-rate samples of a workout are read on demand for the Pro heart-rate curve and are not stored.</li>
+          <li><strong>Write:</strong> Workouts (<code>HKWorkoutType</code>) and Active Energy Burned &ndash; new workouts can optionally be written back to Apple Health. Workouts recorded with Streak on Apple Watch are saved to Apple Health with their energy and, where the watch measures them, distance and power.</li>
         </ul>
       </li>
       <li><strong>Android &mdash; Health Connect:</strong>
@@ -196,7 +196,7 @@
         </ul>
       </li>
     </ul>
-    <p><strong>Where stored:</strong> Health data is exchanged directly with Apple Health (iOS) or Health Connect (Android) on your device. Raw health data, including heart-rate samples, stays in Apple Health or Health Connect and is never transmitted to the developer or shared with any third party. Values imported into a workout (duration, active energy, average heart rate) become part of that Streak entry and are stored like your other workouts: on your device and, on iOS with iCloud enabled, in your private iCloud database (section 2.1). No health data ever reaches a server operated by the developer. Workouts written to Apple Health are stored and managed by Apple Health and are subject to Apple&rsquo;s privacy policy.</p>
+    <p><strong>Where stored:</strong> Health data is exchanged directly with Apple Health (iOS) or Health Connect (Android) on your device. Raw health data, including heart-rate samples, stays in Apple Health or Health Connect and is never transmitted to the developer or shared with any third party. Values imported into a workout (duration, active energy, average heart rate, distance, ascent, average power) become part of that Streak entry and are stored like your other workouts: on your device and, on iOS with iCloud enabled, in your private iCloud database (section 2.1). No health data ever reaches a server operated by the developer. Workouts written to Apple Health are stored and managed by Apple Health and are subject to Apple&rsquo;s privacy policy.</p>
     <p><strong>Sensitive data:</strong> Health data is a special category of personal data under Art.&nbsp;9 GDPR and particularly sensitive personal data under Swiss law. It is processed solely on the basis of your explicit consent (Art.&nbsp;9(2)(a) GDPR), which you grant when you enable Health integration in the app or in your platform&rsquo;s health settings.</p>
     <p><strong>Withdraw consent:</strong></p>
     <ul>
@@ -246,7 +246,7 @@
     <p><strong>No third-party analytics provider:</strong> the analytics software is self-hosted on hardware operated by the developer in Switzerland; data is transmitted TLS-encrypted, and no third-party analytics provider receives it.</p>
 
     <h3>2.9 Export &amp; Backup</h3>
-    <p>On your request, the app creates a CSV file or a JSON backup. The backup contains your workout entries as described in section 2.1, including values taken from Apple Health or Apple Watch such as active energy and average heart rate, plus your custom sports and categories and simple app counters. Settings and breaks are not included. The file goes only where you save or share it. We never receive it. Please handle it with care, as it may contain health information.</p>
+    <p>On your request, the app creates a CSV file or a JSON backup. The backup contains your workout entries as described in section 2.1, including values taken from Apple Health or Apple Watch such as active energy, average heart rate and distance, plus your custom sports and categories and simple app counters. Settings and breaks are not included. The file goes only where you save or share it. We never receive it. Please handle it with care, as it may contain health information.</p>
 
 <h2>3. What We Do NOT Collect</h2>
     <p>Streak does not:</p>
@@ -321,7 +321,7 @@
     </div>
 
     <div class="meta">
-      Zuletzt aktualisiert: 30. November 2026 (v10) &nbsp;&middot;&nbsp;
+      Zuletzt aktualisiert: 8. Dezember 2026 (v11) &nbsp;&middot;&nbsp;
       Entwickler: Anastasios Panagou, Schweiz &nbsp;&middot;&nbsp;
       Plattformen: iOS (Android in Vorbereitung) &nbsp;&middot;&nbsp;
       <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>
@@ -340,7 +340,7 @@
     <h2>2. Daten, die wir bearbeiten</h2>
 
     <h3>2.1 Trainings&#8209; und Aktivit&auml;tsdaten</h3>
-    <p><strong>Was:</strong> Ihre Trainingseintr&auml;ge (Datum und Uhrzeit, Sportart, Fokus, Titel, Dauer, Intensit&auml;t, Notizen, &Uuml;bungen mit S&auml;tzen, Wiederholungen und Gewicht, aktive Energie und durchschnittliche Herzfrequenz, Herkunft wie Apple Watch oder Apple Health) sowie eigene Sportarten und Kategorien.</p>
+    <p><strong>Was:</strong> Ihre Trainingseintr&auml;ge (Datum und Uhrzeit, Sportart, Fokus, Titel, Dauer, Intensit&auml;t, Notizen, &Uuml;bungen mit S&auml;tzen, Wiederholungen und Gewicht, aktive Energie, durchschnittliche Herzfrequenz, Distanz, H&ouml;henmeter und durchschnittliche Leistung, Herkunft wie Apple Watch oder Apple Health) sowie eigene Sportarten und Kategorien.</p>
     <p><strong>Wo gespeichert:</strong></p>
     <ul>
       <li><strong>iOS:</strong> Auf Ihrem Ger&auml;t und, wenn iCloud aktiviert ist, in Ihrer privaten iCloud&#8209;CloudKit&#8209;Datenbank. Diese Daten sind von Apple verschl&uuml;sselt und nur f&uuml;r Sie zug&auml;nglich &ndash; wir haben keinen Zugriff.</li>
@@ -355,8 +355,8 @@
     <ul>
       <li><strong>iOS &mdash; Apple HealthKit:</strong>
         <ul>
-          <li><strong>Lesen:</strong> Trainingseinheiten (<code>HKWorkoutType</code>), aktiv verbrannte Kalorien, Herzfrequenz, Ruhepuls, Schlaf, Schrittanzahl, K&ouml;rpergewicht &ndash; zum Importieren Ihrer Apple&#8209;Health&#8209;Trainings mit Energie und &Oslash;&nbsp;Puls, f&uuml;r den Tageskontext (Schlaf, Bewegung, Ruhepuls), zur Anzeige Ihrer Schritte an Tagen ohne Training, zur Ableitung der Intensit&auml;t einer Einheit und zur Kaloriensch&auml;tzung f&uuml;r den Bewegungsring. Herzfrequenzwerte einer Einheit werden f&uuml;r die Pro&#8209;Pulskurve bei Bedarf gelesen und nicht gespeichert.</li>
-          <li><strong>Schreiben:</strong> Trainingseinheiten und aktiv verbrannte Kalorien &ndash; neue Trainings k&ouml;nnen optional zur&uuml;ck in Apple Health geschrieben werden.</li>
+          <li><strong>Lesen:</strong> Trainingseinheiten (<code>HKWorkoutType</code>), aktiv verbrannte Kalorien, Herzfrequenz, Ruhepuls, Schlaf, Schrittanzahl, K&ouml;rpergewicht, Distanz (Gehen und Laufen, Radfahren, Schwimmen), Leistung (Laufen, Radfahren) &ndash; zum Importieren Ihrer Apple&#8209;Health&#8209;Trainings mit Energie, &Oslash;&nbsp;Puls, Distanz, H&ouml;henmetern und &Oslash;&nbsp;Leistung, f&uuml;r den Tageskontext (Schlaf, Bewegung, Ruhepuls), zur Anzeige Ihrer Schritte an Tagen ohne Training, zur Ableitung der Intensit&auml;t einer Einheit und zur Kaloriensch&auml;tzung f&uuml;r den Bewegungsring. Herzfrequenzwerte einer Einheit werden f&uuml;r die Pro&#8209;Pulskurve bei Bedarf gelesen und nicht gespeichert.</li>
+          <li><strong>Schreiben:</strong> Trainingseinheiten und aktiv verbrannte Kalorien &ndash; neue Trainings k&ouml;nnen optional zur&uuml;ck in Apple Health geschrieben werden. Mit Streak auf der Apple Watch aufgezeichnete Trainings werden mit Energie und, soweit die Uhr sie misst, Distanz und Leistung in Apple Health gespeichert.</li>
         </ul>
       </li>
       <li><strong>Android &mdash; Health Connect:</strong>
@@ -365,7 +365,7 @@
         </ul>
       </li>
     </ul>
-    <p><strong>Wo gespeichert:</strong> Gesundheitsdaten werden direkt zwischen App und Apple Health (iOS) bzw. Health Connect (Android) auf Ihrem Ger&auml;t ausgetauscht. Rohdaten, einschliesslich Pulsverl&auml;ufe, bleiben in Apple Health bzw. Health Connect und werden weder an uns &uuml;bermittelt noch mit Dritten geteilt. In ein Training importierte Werte (Dauer, aktive Energie, durchschnittliche Herzfrequenz) werden Teil dieses Streak&#8209;Eintrags und wie Ihre anderen Trainings gespeichert: auf Ihrem Ger&auml;t und, auf iOS mit aktiviertem iCloud, in Ihrer privaten iCloud&#8209;Datenbank (Abschnitt 2.1). Gesundheitsdaten erreichen nie einen von uns betriebenen Server. In Apple Health geschriebene Trainings werden von Apple Health verwaltet und unterliegen Apples Datenschutzrichtlinien.</p>
+    <p><strong>Wo gespeichert:</strong> Gesundheitsdaten werden direkt zwischen App und Apple Health (iOS) bzw. Health Connect (Android) auf Ihrem Ger&auml;t ausgetauscht. Rohdaten, einschliesslich Pulsverl&auml;ufe, bleiben in Apple Health bzw. Health Connect und werden weder an uns &uuml;bermittelt noch mit Dritten geteilt. In ein Training importierte Werte (Dauer, aktive Energie, durchschnittliche Herzfrequenz, Distanz, H&ouml;henmeter, durchschnittliche Leistung) werden Teil dieses Streak&#8209;Eintrags und wie Ihre anderen Trainings gespeichert: auf Ihrem Ger&auml;t und, auf iOS mit aktiviertem iCloud, in Ihrer privaten iCloud&#8209;Datenbank (Abschnitt 2.1). Gesundheitsdaten erreichen nie einen von uns betriebenen Server. In Apple Health geschriebene Trainings werden von Apple Health verwaltet und unterliegen Apples Datenschutzrichtlinien.</p>
     <p><strong>Sensible Daten:</strong> Gesundheitsdaten geh&ouml;ren zu den besonderen Kategorien personenbezogener Daten nach Art.&nbsp;9 DSGVO und zu den besonders sch&uuml;tzenswerten Personendaten nach Schweizer Datenschutzrecht. Wir bearbeiten sie ausschliesslich auf Basis Ihrer ausdr&uuml;cklichen Einwilligung (Art.&nbsp;9 Abs.&nbsp;2 lit.&nbsp;a DSGVO), die Sie durch Aktivierung der Gesundheits&#8209;Integration in der App oder den Plattform&#8209;Einstellungen erteilen.</p>
     <p><strong>Einwilligung widerrufen:</strong></p>
     <ul>
@@ -415,7 +415,7 @@
     <p><strong>Kein Analyseanbieter als Dritter:</strong> Die Analysesoftware l&auml;uft selbst gehostet auf Hardware, die der Entwickler in der Schweiz betreibt; die Daten werden TLS&#8209;verschl&uuml;sselt &uuml;bertragen, und kein Analyseanbieter erh&auml;lt sie.</p>
 
     <h3>2.9 Export und Backup</h3>
-    <p>Auf Ihren Wunsch erstellt die App eine CSV&#8209;Datei oder ein JSON&#8209;Backup. Das Backup enth&auml;lt Ihre Trainingseintr&auml;ge wie in Abschnitt 2.1 beschrieben, also auch aus Apple Health oder von der Apple Watch &uuml;bernommene Werte wie aktive Energie und durchschnittliche Herzfrequenz, dazu eigene Sportarten und Kategorien sowie einfache Z&auml;hler der App. Einstellungen und Pausen sind nicht enthalten. Die Datei geht nur dorthin, wo Sie sie selbst speichern oder teilen. Wir erhalten sie nicht. Gehen Sie sorgf&auml;ltig mit ihr um, weil sie Gesundheitsangaben enthalten kann.</p>
+    <p>Auf Ihren Wunsch erstellt die App eine CSV&#8209;Datei oder ein JSON&#8209;Backup. Das Backup enth&auml;lt Ihre Trainingseintr&auml;ge wie in Abschnitt 2.1 beschrieben, also auch aus Apple Health oder von der Apple Watch &uuml;bernommene Werte wie aktive Energie, durchschnittliche Herzfrequenz und Distanz, dazu eigene Sportarten und Kategorien sowie einfache Z&auml;hler der App. Einstellungen und Pausen sind nicht enthalten. Die Datei geht nur dorthin, wo Sie sie selbst speichern oder teilen. Wir erhalten sie nicht. Gehen Sie sorgf&auml;ltig mit ihr um, weil sie Gesundheitsangaben enthalten kann.</p>
 
 <h2>3. Was wir nicht erfassen</h2>
     <p>Streak:</p>
